@@ -1,4 +1,5 @@
 FitChain Gym Database
+
 MSc Data Science and AI - Introduction to Programming and Data Management
 
 REQUIREMENTS
